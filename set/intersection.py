@@ -1,13 +1,31 @@
 
-# intersection
+# # intersection
+
+# arr1 = [1, 2, 2, 3, 4]
+# arr2 = [2, 2, 3, 5]
+
+# result = []
+
+# for num in arr1:
+#     if num in arr2:
+#         if num not in result:
+#             result.append(num)
+
+# print(result)
+
 
 arr1 = [1, 2, 2, 3, 4]
 arr2 = [2, 2, 3, 5]
 
-result = []
+freq = {}
 
 for num in arr1:
-    if num in arr2:
+    freq[num] = 1
+
+result = []
+
+for num in arr2:
+    if num in freq:
         if num not in result:
             result.append(num)
 
