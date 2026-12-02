@@ -13,20 +13,36 @@
 
 # print(result)
 
+# better
 
+
+# arr1 = [1, 2, 2, 3, 4]
+# arr2 = [2, 2, 3, 5]
+
+# freq = {}
+
+# for num in arr1:
+#     freq[num] = 1
+
+# result = []
+
+# for num in arr2:
+#     if num in freq:
+#         if num not in result:
+#             result.append(num)
+
+# print(result)
+
+
+# optimal using set
 arr1 = [1, 2, 2, 3, 4]
 arr2 = [2, 2, 3, 5]
 
-freq = {}
+set1 = set(arr1)
+set2 = set(arr2)
 
-for num in arr1:
-    freq[num] = 1
-
-result = []
-
-for num in arr2:
-    if num in freq:
-        if num not in result:
-            result.append(num)
+result = list(set1 & set2)
 
 print(result)
+
+
