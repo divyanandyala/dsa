@@ -34,14 +34,27 @@
 # print(result)
 
 
-# optimal using set
-arr1 = [1, 2, 2, 3, 4]
-arr2 = [2, 2, 3, 5]
+# # optimal using set
+# arr1 = [1, 2, 2, 3, 4]
+# arr2 = [2, 2, 3, 5]
 
-set1 = set(arr1)
-set2 = set(arr2)
+# set1 = set(arr1)
+# set2 = set(arr2)
 
-result = list(set1 & set2)
+# result = list(set1 & set2)
+
+# print(result)
+
+
+# Find the Difference Between Two Sets
+A = {1, 2, 3, 4, 5}
+B = {3, 4, 5, 6, 7}
+
+result = []
+
+for num in A:
+    if num not in B:
+        result.append(num)
 
 print(result)
 
