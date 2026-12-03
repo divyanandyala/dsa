@@ -1,3 +1,5 @@
+
+# brute force
 def union_brute(arr1, arr2):
     result = []
 
