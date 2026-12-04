@@ -1,3 +1,4 @@
+# brute
 def happy_number(n):
     while n != 1:
         total = 0
