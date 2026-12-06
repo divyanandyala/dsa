@@ -38,3 +38,17 @@ for num, count in freq.items():
         unique.append(num)
 
 print(unique)
+
+# optimal
+a = [1, 2, 3, 4]
+b = [2, 3, 5, 6]
+c = [3, 6, 7, 8]
+
+freq = {}
+
+for num in a + b + c:
+    freq[num] = freq.get(num, 0) + 1
+
+unique = {num for num in freq if freq[num] == 1}
+
+print(unique)
