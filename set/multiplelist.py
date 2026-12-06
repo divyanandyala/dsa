@@ -1,1 +1,19 @@
 # brute force
+a = [1, 2, 3, 4]
+b = [2, 3, 5, 6]
+c = [3, 6, 7, 8]
+
+all_numbers = a + b + c
+unique = []
+
+for num in all_numbers:
+    count = 0
+
+    for item in all_numbers:
+        if num == item:
+            count += 1
+
+    if count == 1:
+        unique.append(num)
+
+print(unique)
