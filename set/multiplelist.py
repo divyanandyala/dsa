@@ -39,7 +39,7 @@ for num, count in freq.items():
 
 print(unique)
 
-# optimal
+# optimal force
 a = [1, 2, 3, 4]
 b = [2, 3, 5, 6]
 c = [3, 6, 7, 8]
