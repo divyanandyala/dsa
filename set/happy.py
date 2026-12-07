@@ -50,7 +50,7 @@ def next_number(n):
 
     return total
 
-
+# optimal
 def happy_number(n):
     slow = n
     fast = next_number(n)
