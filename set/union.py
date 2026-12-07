@@ -18,7 +18,7 @@
 
 
 
-# better
+# better force
 # def union_better(arr1, arr2):
 #     result = set()
 
