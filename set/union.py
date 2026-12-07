@@ -37,7 +37,7 @@
 # print(union_better(arr1, arr2))
 
 
-# optimal
+# optimal force
 
 def union_optimal(arr1, arr2):
 
