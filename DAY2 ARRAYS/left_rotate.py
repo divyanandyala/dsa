@@ -1,3 +1,4 @@
+# brute
 # def left_brute_force(arr):
 #     n=len(arr)
 #     temp=[0]*n
@@ -7,7 +8,11 @@
 #     return temp
 
 # print(left_brute_force([1,2,3,4,5]))
+# 
 
+
+
+#
 # arr = [10, 20, 30, 40]
 
 # temp = []
