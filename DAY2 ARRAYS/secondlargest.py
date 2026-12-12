@@ -1,3 +1,4 @@
+# better
 arr=list(map(int,input("enter a values").split()))
 largest=arr[0]
 second=None
