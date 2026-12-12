@@ -31,7 +31,7 @@ def find_position(arr, target):
 
     return -1
 
-
+# 
 arr = [5, 8, 2, 9]
 target = 2
 
