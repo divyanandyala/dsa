@@ -63,7 +63,7 @@
 
 # print(left_rotate_optimal([1,2,3,4,5]))
 
-
+# optimal
 arr = [10, 20, 30, 40]
 
 first = arr[0]
