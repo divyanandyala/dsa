@@ -34,3 +34,5 @@
 
 # arr = [1, 2, 3]
 # print(permutations(arr))
+
+# optimal
